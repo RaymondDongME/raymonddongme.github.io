@@ -84,10 +84,17 @@
         }
 
         .project {
-            background: #1b2935;
-            padding: 25px;
-            border: 1px solid #304253;
-            border-radius: 10px;
+    background: #1b2935;
+    padding: 28px;
+    border: 1px solid #304253;
+    border-radius: 12px;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
         }
 
         .project h3 {
