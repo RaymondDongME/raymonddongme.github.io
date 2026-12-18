@@ -354,7 +354,13 @@ html.section-motion body > section.is-active, html.section-motion body > section
     
         .resume-subsection { margin-top: 36px; text-align: center; }
         .resume-subsection .project-button { width: fit-content; }
-    </style>
+    
+.certifications-subsection { margin-top: 28px; }
+.certification-list { display: grid; grid-template-columns: repeat(auto-fit,minmax(180px,1fr)); gap: 10px; }
+.certification-item { border: 1px solid #d9d0cb; border-radius: 8px; padding: 12px 16px; color: inherit; background: rgba(255,255,255,.45); }
+.certification-item strong { display:block; font-size: 1rem; }
+.certification-item span { font-size: .85rem; }
+</style>
 
 <style>
 .projects .project {padding:0; overflow:hidden; display:flex; flex-direction:column;}
@@ -471,6 +477,15 @@ html.section-motion body > section.is-active, html.section-motion body > section
             <span>Manufacturing</span>
             <span>Testing & Evaluation</span>
         </div>
+
+    <div class="certifications-subsection" id="certifications">
+        <h2>Certifications</h2>
+        <div class="certification-list">
+            <div class="certification-item"><strong>NOCTI</strong><span>Certification</span></div>
+            <div class="certification-item"><strong>SolidWorks</strong><span>Certified SOLIDWORKS Associate (CSWA)</span></div>
+            <div class="certification-item"><strong>Onshape</strong><span>Certification</span></div>
+        </div>
+    </div>
 
     <div class="resume-subsection" id="contact">
     <h2>Resume</h2>
