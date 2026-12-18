@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -363,6 +364,15 @@ html.section-motion body > section.is-active, html.section-motion body > section
 .certification-item .certificate-link { display:block; width:fit-content; margin-top:8px; font-size:.85rem; font-weight:bold; color:#8B1E2D; text-decoration:none; }
 .certification-item .certificate-link:hover, .certification-item .certificate-link:focus-visible { text-decoration:underline; }
 
+
+/* Match the existing Featured Projects section divider. */
+#skills > h2,
+#certifications > h2,
+#contact > h2 {
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #D2B5B5;
+}
 </style>
 
 <style>
@@ -484,9 +494,21 @@ html.section-motion body > section.is-active, html.section-motion body > section
     <div class="certifications-subsection" id="certifications">
         <h2>Certifications</h2>
         <div class="certification-list">
-            <div class="certification-item"><strong>NOCTI</strong><span>Certification</span></div>
-            <div class="certification-item"><strong>SolidWorks</strong><span>Certified SOLIDWORKS Associate (CSWA)</span></div>
-            <div class="certification-item"><strong>Onshape</strong><span>Certification</span></div>
+            <div class="certification-item">
+                <strong>NOCTI</strong>
+                <span>Engineering Technology Foundations</span>
+                <a class="certificate-link" href="NOCTI.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+            </div>
+            <div class="certification-item">
+                <strong>SolidWorks</strong>
+                <span>SOLIDWORKS Design Associate (CSWA)</span>
+                <a class="certificate-link" href="Solidworks_CSWA.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+            </div>
+            <div class="certification-item">
+                <strong>Onshape</strong>
+                <span>CAD Basics</span>
+                <a class="certificate-link" href="Onshape_CAD_Basics.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+            </div>
             <div class="certification-item">
                 <strong>Geomiq Academy</strong>
                 <span>Geometric Dimensioning &amp; Tolerancing (GD&amp;T)</span>
@@ -548,3 +570,6 @@ html.section-motion body > section.is-active, html.section-motion body > section
 </script>
 </body>
 </html>
+
+
+
